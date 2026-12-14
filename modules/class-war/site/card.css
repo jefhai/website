@@ -75,15 +75,15 @@
   [data-module-card="class-war"] .tool-ribbon i {
     transition: transform 0.2s ease;
   }
+}
 
-  [data-module-card="class-war"]:is(:hover, :focus-visible) {
-    transform: translateY(-3px);
-    box-shadow: 0 18px 48px rgba(23, 68, 62, 0.2);
-  }
+[data-module-card="class-war"]:is(:hover, :focus-visible) {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 48px rgba(23, 68, 62, 0.2);
+}
 
-  [data-module-card="class-war"]:is(:hover, :focus-visible) .tool-ribbon i {
-    transform: translateX(4px);
-  }
+[data-module-card="class-war"]:is(:hover, :focus-visible) .tool-ribbon i {
+  transform: translateX(4px);
 }
 
 @media (max-width: 590px) {
